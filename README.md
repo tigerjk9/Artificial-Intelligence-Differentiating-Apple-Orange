@@ -1,3 +1,6 @@
+> **📦 이 저장소는 보관(archive)되었습니다.** 같은 내용의 저장소를 하나로 합쳤습니다.
+> 최신 코드는 **[tigerjk9/Apple_Orange_Classifier](https://github.com/tigerjk9/Apple_Orange_Classifier)** 에서 보세요.
+
 # 인공지능 사과와 오렌지 구분하기
 
 [티처블 머신(Teachable Machine)](https://teachablemachine.withgoogle.com/)으로 학습시킨 이미지 모델을
